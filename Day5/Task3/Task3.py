@@ -207,3 +207,15 @@ pred_df = pd.DataFrame({
 })
 pred_df.to_csv(out_dir / "final_predictions.csv", index=False)
 print("\nSaved in:", out_dir.resolve())
+
+
+# ---- Visualise feature importances of the best model and explain the top 5 in business terms
+# Tuned Logistic Regression gave the best result (0.8398 ROC-AUC, 0.5574 F1), better than Random Forest (0.7835) and XGBoost (0.7803). With a 0.466 threshold, it catches 76.6% of employees who might leave.
+# Top 5 Reasons Employees Leave:
+# Low Environment Satisfaction: Unhappy with the workplace or team culture.
+# Low Job Involvement: Not feeling connected or interested in the work.
+# Junior Job Level: Early-career staff looking for better pay or growth.
+# Overtime: Too many extra hours causing stress and burnout.
+# Frequent Travel: Traveling often hurts work-life balance.
+
+
